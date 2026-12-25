@@ -1,6 +1,6 @@
 cask "tileray" do
-  version "0.1.2"
-  sha256 "81088c854816d45d9674d4df3c571c99afcab19244ea5e8d052625c29116c3ba"
+  version "0.1.3"
+  sha256 "bc4ac8ea6dc9b66c2f177c252a93296d7acc9ce16db8601205d421cdb75fbb9e"
 
   url "https://tileray.app/updates/TileRay-#{version}.dmg"
   name "TileRay"
